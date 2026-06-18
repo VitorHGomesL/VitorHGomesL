@@ -44,7 +44,7 @@ Atualmente, busco **estágios em Tecnologia (Engenharia de Software e/ou Seguran
 
 ## 📫 Como me encontrar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitorhgomesl)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto: lourencovitor2@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lourencovitor2@gmail.com)
 
 > *"A educação não transforma o mundo. Educação muda as pessoas. Pessoas transformam o mundo." - Paulo Freire*
 
