@@ -1,50 +1,103 @@
-# Olá, eu sou o Vitor Henrique! 👋
+# Vitor Gomes
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na USCS, com foco em **Engenharia de Software e Cibersegurança**. 
+**Python Backend Developer em formação | FastAPI | Automação | Segurança | Git**
 
-Trago uma bagagem única do mercado jurídico: cursei a Faculdade de Direito e possuo experiência profissional em **Direito Societário e Mercado de Capitais**. Essa vivência me deu uma base sólida em *compliance*, raciocínio estruturado e resolução de problemas complexos — habilidades que hoje aplico na construção de sistemas seguros e eficientes na área de tecnologia.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco em desenvolvimento backend usando **Python**, **FastAPI**, **SQLite/PostgreSQL**, automação via CLI e boas práticas de organização de código.
 
-Acredito que o aprendizado é um processo de transformação contínua. Meu foco atual está no desenvolvimento backend, na automação de rotinas e na compreensão da infraestrutura tecnológica.
+Antes da transição para tecnologia, atuei na área jurídica e em moderação de conteúdo bilíngue, desenvolvendo uma base forte em **análise de riscos**, **documentação técnica**, **atenção a detalhes**, **raciocínio lógico** e **tomada de decisão em ambientes de alto volume**.
 
----
-
-## 🛠️ Stack Tecnológica & Proficiência Técnica
-
-> **Nota sobre a métrica:** Para fugir de estimativas imprecisas ("achismos"), as porcentagens de domínio abaixo foram calculadas com o auxílio de **Inteligência Artificial (IA)**. 
->
-> A IA mapeou minhas interações reais com código e aplicou a seguinte fórmula ponderada para refletir a complexidade do meu envolvimento com cada stack:
-> `Domínio (%) = [(Projetos Aplicados * 30) + (Conceitos Dominados * 10) + (Tempo de Estudo Focado * 5)] / Constante de Proficiência do Mercado (100)`
-
-| Tecnologia | Nível de Domínio | Justificativa do Cálculo Analítico |
-| :--- | :--- | :--- |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" height="30" /> **Python** | `███████████████░░░░░` **75%** | Projetos práticos (sistemas CLI e automação de arquivos), aplicação sólida de POO e manipulação estrutural de dados. |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="30" height="30" /> **Linux** | `█████████░░░░░░░░░░░` **45%** | Familiaridade com navegação, execução de scripts, uso do terminal para automações (ADB) e fundamentos essenciais de cibersegurança. |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="30" height="30" /> **FastAPI** | `██████░░░░░░░░░░░░░░` **30%** | Fase de assimilação teórica e introdução arquitetural (entendimento de rotas, integrações base e verbos HTTP). |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" height="30" /> **JavaScript**| `█████░░░░░░░░░░░░░░░` **25%** | Reconhecimento de sintaxe e estruturação de lógica inicial, atuando como base de apoio para o ecossistema. |
+Atualmente busco oportunidades de **estágio ou posição júnior em desenvolvimento Python/backend**, com interesse especial em sistemas bem estruturados, automação, segurança e APIs.
 
 ---
 
-## 💻 Projetos em Destaque
+## Foco atual
 
-### 🏦 VG Bank
-*Um sistema bancário desenvolvido em Python via Command Line Interface (CLI).*
-* **O que apliquei:** Programação Orientada a Objetos (POO), encapsulamento (Getters/Setters), validação rigorosa de dados e lógica estruturada de fluxo de usuários.
-* **Stack principal:** Python.
-
-### 🎮 StardewSync-ADB
-*Script de automação para sincronização de save files entre PC e dispositivos Android.*
-* **O que apliquei:** Manipulação do protocolo ADB (Android Debug Bridge), gerenciamento de arquivos do sistema (módulo `os` do Python) e automação de processos diretamente via terminal.
-* **Stack principal:** Python, Shell/Linux, ADB.
+* Desenvolvimento backend com **Python** e **FastAPI**
+* APIs REST com validação de dados e separação em camadas
+* Persistência com **SQLite** e estudos em **PostgreSQL**
+* Testes automatizados com **pytest/unittest**
+* Automação via CLI
+* Git, GitHub e fluxo de branches
+* Fundamentos de segurança e análise de riscos
 
 ---
 
-## 🚀 O que estou buscando
+## Tecnologias
 
-Atualmente, busco **estágios em Tecnologia (Engenharia de Software e/ou Segurança da Informação)** em instituições financeiras e empresas de tecnologia, onde eu possa aplicar minha base de lógica de programação junto com a minha visão de negócios e regras de *compliance*.
+**Backend:** Python, FastAPI, SQLAlchemy, Pydantic
+**Banco de dados:** SQLite, PostgreSQL
+**Testes:** pytest, unittest
+**CLI e automação:** Typer, Rich, ADB
+**Ferramentas:** Git, GitHub, Linux, VS Code
+**Outros:** JavaScript, HTML, CSS
 
-## 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitorhgomesl)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lourencovitor2@gmail.com)
+---
 
-> *"A educação não transforma o mundo. Educação muda as pessoas. Pessoas transformam o mundo." - Paulo Freire*
+## Projetos em destaque
+
+### PsicOps
+
+API backend desenvolvida com **FastAPI**, estruturada em camadas de rota, serviço, repositório, schemas e modelos.
+
+O projeto demonstra fundamentos importantes de backend, incluindo:
+
+* Organização modular
+* CRUD de tarefas
+* Validação de dados com Pydantic
+* Persistência com SQLAlchemy
+* Tratamento de erros
+* Testes automatizados
+
+**Stack:** Python, FastAPI, SQLAlchemy, SQLite, pytest
+
+---
+
+### StardewSync-ADB
+
+Aplicação em Python para sincronização de arquivos entre PC e Android utilizando **ADB**.
+
+O projeto nasceu de uma necessidade real: automatizar o gerenciamento de saves do Stardew Valley entre dispositivos, com foco em praticidade, backup e confiabilidade.
+
+O projeto demonstra:
+
+* Uso de comandos externos com Python
+* Automação via CLI
+* Diagnóstico de dispositivos Android
+* Manipulação segura de caminhos e arquivos
+* Organização modular
+* Testes para fluxos críticos
+
+**Stack:** Python, ADB, Typer, Rich, unittest
+
+---
+
+### Tabelinha do Terror
+
+Projeto acadêmico desenvolvido em **JavaScript vanilla**, criado no início da minha jornada em programação.
+
+Mantido como registro de evolução, demonstra manipulação de DOM, lógica de cálculo e construção de interface simples sem frameworks.
+
+**Stack:** HTML, CSS, JavaScript
+
+---
+
+## O que estou buscando
+
+Busco uma oportunidade para atuar com desenvolvimento de software, principalmente em backend Python, onde eu possa aplicar minha experiência prévia com análise, documentação e raciocínio estruturado na construção de sistemas confiáveis e bem organizados.
+
+Tenho interesse em times que valorizem:
+
+* Código claro e manutenível
+* Aprendizado contínuo
+* Boas práticas de desenvolvimento
+* Testes e documentação
+* Segurança e confiabilidade
+
+---
+
+## Contato
+
+* LinkedIn: [linkedin.com/in/vitorhgomesl](https://www.linkedin.com/in/vitorhgomesl/)
+* GitHub: [github.com/VitorHGomesL](https://github.com/VitorHGomesL)
+* Email: [lourencovitor2@gmail.com](mailto:lourencovitor2@gmail.com)
 
