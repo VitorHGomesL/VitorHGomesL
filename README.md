@@ -2,7 +2,7 @@
 
 **Python Backend Developer em formação | FastAPI | Automação | Segurança | Git**
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco em desenvolvimento backend usando **Python**, **FastAPI**, **SQLite/PostgreSQL**, automação via CLI e boas práticas de organização de código.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco em desenvolvimento backend usando **Python**, **FastAPI**, **SQLAlchemy/PostgreSQL**, automação via CLI e boas práticas de organização de código.
 
 Antes da transição para tecnologia, atuei na área jurídica e em moderação de conteúdo bilíngue, desenvolvendo uma base forte em **análise de riscos**, **documentação técnica**, **atenção a detalhes**, **raciocínio lógico** e **tomada de decisão em ambientes de alto volume**.
 
