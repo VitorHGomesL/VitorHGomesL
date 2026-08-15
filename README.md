@@ -35,7 +35,7 @@ Atualmente busco oportunidades de **estágio ou posição júnior em desenvolvim
 
 ## Projetos em destaque
 
-### PsicOps
+### Tomichi
 
 API backend desenvolvida com **FastAPI**, estruturada em camadas de rota, serviço, repositório, schemas e modelos.
 
@@ -68,16 +68,6 @@ O projeto demonstra:
 * Testes para fluxos críticos
 
 **Stack:** Python, ADB, Typer, Rich, unittest
-
----
-
-### Tabelinha do Terror
-
-Projeto acadêmico desenvolvido em **JavaScript vanilla**, criado no início da minha jornada em programação.
-
-Mantido como registro de evolução, demonstra manipulação de DOM, lógica de cálculo e construção de interface simples sem frameworks.
-
-**Stack:** HTML, CSS, JavaScript
 
 ---
 
